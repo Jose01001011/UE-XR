@@ -45,8 +45,8 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
+  - NavMeshGround
+  - NavMeshObstacles
   - Thief
   - 
   - 
